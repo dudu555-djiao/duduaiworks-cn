@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 72" fill="none">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .letter { transform-box:fill-box; transform-origin:center 78%; animation:stamp .42s cubic-bezier(.22,.68,.22,1) backwards; }
+      .spark { transform-box:fill-box; transform-origin:center; animation:shine .58s .52s cubic-bezier(.22,.68,.22,1) backwards; }
+    }
+    @keyframes stamp {
+      from { transform:scale(.88,.58) rotate(7deg); opacity:.4; }
+      52% { transform:scale(.98,1.085) rotate(-2deg); opacity:1; }
+      74% { transform:scale(1.015,.97); }
+      to { transform:scale(1); }
+    }
+    @keyframes shine {
+      from { transform:rotate(-86deg) scale(.2); opacity:0; }
+      56% { transform:rotate(9deg) scale(1.13); opacity:1; }
+      to { transform:rotate(0deg) scale(1); }
+    }
+  </style>
+  <defs>
+    <path id="D" d="M5 45 11 19C1 22-2 12 7 8 29-2 52 4 52 23 52 43 31 57 11 58 6 58 3 55 5 45ZM23 16 17 46C30 42 40 33 39 23 39 17 32 15 23 16Z"/>
+    <path id="U" d="M52 28C54 20 65 20 64 28 62 36 58 46 62 46 66 46 71 36 74 26 76 20 87 21 85 29L81 46C85 43 88 42 89 46 90 51 83 57 77 57 72 57 70 54 70 51 64 58 58 60 53 57 46 53 48 43 52 28Z"/>
+  </defs>
+  <g transform="translate(1 5) rotate(-4 84 30)" fill="#2457ed" fill-rule="evenodd">
+    <g class="letter"><use href="#D"/></g>
+    <g class="letter" style="animation-delay:.115s"><use href="#U"/></g>
+    <g class="letter" style="animation-delay:.23s"><use href="#D" x="82" y="1"/></g>
+    <g class="letter" style="animation-delay:.345s"><use href="#U" x="82" y="1"/></g>
+  </g>
+  <path class="spark" d="M153 1c1 10 4 14 12 15-9 2-12 5-15 15 0-9-4-13-12-15 9-1 13-5 15-15Z" fill="#ffbf19"/>
+</svg>
