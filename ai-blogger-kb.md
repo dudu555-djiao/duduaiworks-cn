@@ -143,4 +143,4 @@
 - **新域名（即将启用）**：https://duduaiworks.cn/
 - **开源工具仓库**：https://github.com/dudu555-djiao
 - **抖音账号**：嘟嘟DuDu
-- **合作与交流（微信/合作号）**：`du_ai_du`（添加请备注来意）
+- **微信**：`du_ai_du`（添加时请简单介绍自己）
